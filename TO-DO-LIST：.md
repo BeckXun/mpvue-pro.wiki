@@ -3,5 +3,6 @@
 3. ~~完善vuex~~
 4. 完善工具类
 5. 完善READEME.md
+6. push前强制校验eslint是否通过
 
 ps: 欢迎提PR
