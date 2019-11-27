@@ -5,5 +5,6 @@
 5. 完善READEME.md
 6. ~~push前强制校验eslint是否通过~~
 7. ~~commit message 强制规范~~
+8. ~~基于airbnb-base的eslint~~
 
 ps: 欢迎提PR
