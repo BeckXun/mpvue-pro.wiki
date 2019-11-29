@@ -7,5 +7,6 @@
 7. ~~commit message 强制规范~~
 8. ~~基于airbnb-base的eslint~~
 9. 第三方UI组件库
+10. 兼容vue-router的路由写法
 
 ps: 欢迎提PR
