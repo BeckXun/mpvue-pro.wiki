@@ -6,5 +6,6 @@
 6. ~~push前强制校验eslint是否通过~~
 7. ~~commit message 强制规范~~
 8. ~~基于airbnb-base的eslint~~
+9. 第三方UI组件库
 
 ps: 欢迎提PR
